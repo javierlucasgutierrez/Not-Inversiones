@@ -1,9 +1,9 @@
 [
  {
-  "fecha": "2026-12-01",
-  "cierre": 7414.56,
-  "media200": 7359.72,
-  "distancia": 0.0075,
+  "fecha": "2026-12-02",
+  "cierre": 7416.63,
+  "media200": 7362.54,
+  "distancia": 0.0073,
   "estado": "FUERA",
   "estado_hoy": "DENTRO",
   "revision_anterior": "2026-11-30",
