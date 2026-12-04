@@ -1,11 +1,11 @@
 [
  {
-  "fecha": "2026-12-03",
-  "cierre": 7402.13,
-  "media200": 7365.07,
-  "distancia": 0.005,
+  "fecha": "2026-12-04",
+  "cierre": 7291.38,
+  "media200": 7367.23,
+  "distancia": -0.0103,
   "estado": "FUERA",
-  "estado_hoy": "DENTRO",
+  "estado_hoy": "FUERA",
   "revision_anterior": "2026-11-30",
   "proxima_revision": "2026-12-31",
   "producto": "ETF S&P 500 (x1)"
