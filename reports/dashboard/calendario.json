@@ -7,9 +7,9 @@
  },
  {
   "fecha": "2026-12-31",
-  "estado": "Pendiente",
-  "resultado": "",
-  "cierre": null
+  "estado": "Hecha",
+  "resultado": "FUERA",
+  "cierre": 7263.04
  },
  {
   "fecha": "2027-01-29",
